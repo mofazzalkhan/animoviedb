@@ -1,0 +1,81 @@
+body {
+    background-color: #FCFAEE;
+    color: #384b70;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: -1;
+    background: linear-gradient(135deg, #FCFAEE 60%, #507687 100%);
+    opacity: 0.8;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: -2;
+    background-image: url('/AniMovieDB/assets/images/cartoon_movie_bg.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.25;
+}
+/* ...existing code... */
+.navbar-brand, .nav-link, .navbar-dark .navbar-nav .nav-link {
+    color: #FCFAEE !important;
+}
+.btn-primary {
+    background-color: #507687;
+    border-color: #507687;
+    color: #FCFAEE;
+}
+.btn-danger {
+    background-color: #B9001F;
+    border-color: #B9001F;
+    color: #FCFAEE;
+}
+.card {
+    border: 1px solid #507687;
+    background-color: #FCFAEE;
+}
+.card-header {
+    background-color: #384b70;
+    color: #FCFAEE;
+}
+.card-title {
+    color: #B9001F;
+}
+.table {
+    background-color: #FCFAEE;
+    color: #384b70;
+}
+.table th {
+    background-color: #507687;
+    color: #FCFAEE;
+}
+.table td {
+    background-color: #FCFAEE;
+    color: #384b70;
+}
+.alert-danger {
+    background-color: #B9001F;
+    color: #FCFAEE;
+    border-color: #B9001F;
+}
+.alert-success {
+    background-color: #507687;
+    color: #FCFAEE;
+    border-color: #507687;
+}
+footer {
+    background-color: #384b70;
+    color: #FCFAEE;
+    padding: 1rem 0;
+    text-align: center;
+}

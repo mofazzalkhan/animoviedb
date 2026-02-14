@@ -1,0 +1,30 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#FCFAEE"/>
+<!-- Main swirl background -->
+<path d="M0,800 Q600,1000 1920,800 Q1600,400 0,800" fill="#507687" opacity="0.25"/>
+<ellipse cx="400" cy="250" rx="180" ry="80" fill="#B9001F" opacity="0.35"/>
+<ellipse cx="1700" cy="950" rx="220" ry="100" fill="#384b70" opacity="0.3"/>
+<ellipse cx="900" cy="600" rx="320" ry="120" fill="#507687" opacity="0.18"/>
+<ellipse cx="1400" cy="300" rx="120" ry="60" fill="#B9001F" opacity="0.25"/>
+<ellipse cx="600" cy="900" rx="100" ry="40" fill="#384b70" opacity="0.18"/>
+<!-- Cartoon Movie Popcorn Box -->
+<rect x="1500" y="150" width="80" height="120" rx="18" fill="#FCFAEE" stroke="#B9001F" stroke-width="8"/>
+<rect x="1515" y="170" width="50" height="80" rx="10" fill="#B9001F"/>
+<ellipse cx="1540" cy="150" rx="20" ry="18" fill="#FCFAEE" stroke="#507687" stroke-width="4"/>
+<ellipse cx="1560" cy="150" rx="18" ry="16" fill="#FCFAEE" stroke="#507687" stroke-width="4"/>
+<!-- Cartoon Movie Reel -->
+<circle cx="300" cy="900" r="60" fill="#507687" stroke="#384b70" stroke-width="8"/>
+<circle cx="300" cy="900" r="30" fill="#FCFAEE" stroke="#B9001F" stroke-width="4"/>
+<circle cx="300" cy="900" r="10" fill="#B9001F"/>
+<!-- Film Strip -->
+<rect x="1100" y="700" width="300" height="30" rx="8" fill="#507687"/>
+<rect x="1120" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<rect x="1160" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<rect x="1200" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<rect x="1240" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<rect x="1280" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<rect x="1320" y="705" width="20" height="20" rx="3" fill="#FCFAEE"/>
+<!-- Cartoon Stars -->
+<polygon points="180,180 190,210 220,210 195,225 205,255 180,235 155,255 165,225 140,210 170,210" fill="#B9001F" opacity="0.7"/>
+<polygon points="1720,180 1730,210 1760,210 1735,225 1745,255 1720,235 1695,255 1705,225 1680,210 1710,210" fill="#507687" opacity="0.7"/>
+</svg>
